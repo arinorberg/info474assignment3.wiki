@@ -7,8 +7,8 @@
 ### [Bundled source code](https://github.com/arinorberg/info474assignment3)
 
 ### Breakdown for how work was split:
-Ari:
-Jillian:
+#### Ari:
+#### Jillian:
 
 ## Commentary on the development process
 Roughly how much time did you spend developing your application? 

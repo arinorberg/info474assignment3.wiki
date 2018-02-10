@@ -1,13 +1,13 @@
-# Data Description + Visualization Storyboards
+## Data Description + Visualization Storyboards
 
-# A brief description of your final interactive visualization application.
+## A brief description of your final interactive visualization application.
 
-# An explanation of changes between the storyboard and the final implementation.
+## An explanation of changes between the storyboard and the final implementation.
 
-Bundled source code: 
+### Bundled source code: 
 
-Breakdown for how work was split:
+### Breakdown for how work was split:
 
-# Commentary on the development process
+## Commentary on the development process
 Roughly how much time did you spend developing your application? 
 What aspects took the most time?

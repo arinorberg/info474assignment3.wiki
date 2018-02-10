@@ -4,7 +4,7 @@
 
 ## An explanation of changes between the storyboard and the final implementation.
 
-### Bundled source code: 
+### [Bundled source code](https://github.com/arinorberg/info474assignment3)
 
 ### Breakdown for how work was split:
 

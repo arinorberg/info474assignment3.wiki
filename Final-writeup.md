@@ -12,4 +12,5 @@
 
 ## Commentary on the development process
 #### Roughly how much time did you spend developing your application? 
+9 hours saturday-sunday
 #### What aspects took the most time?

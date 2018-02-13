@@ -33,3 +33,13 @@ LSTAT - % lower status of the population
 MEDV - Median value of owner-occupied homes in $1000's
 
 Many of these variables have a correlation with each other, making this dataset a good one for exploratory analysis. Plotting variations of this data's variables against each other provides insight into these correlations/effects, and gives the analyzer ideas for further analysis. Therefore, we wanted to create a visualization tool that facilitated exploratory analysis for complex and multivariate datasets. 
+
+Storyboards:
+
+![](http://i66.tinypic.com/33xyb1y.jpg)
+![](http://i65.tinypic.com/29bmuyo.jpg)
+![](http://i63.tinypic.com/x0xwtt.jpg)
+![](http://i67.tinypic.com/6htaf8.jpg)
+![](http://i66.tinypic.com/qoatcy.jpg)
+![](http://i64.tinypic.com/n3q07m.jpg)
+![](http://i67.tinypic.com/covte.jpg)

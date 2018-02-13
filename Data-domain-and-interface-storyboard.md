@@ -1,4 +1,4 @@
-We chose to implement the following interactive visualization techniques: slider to filter data ranges, dropdowns to select columns for x/y axes, button to switch x and y axes, and dropdown to select variable for color encoding. These were our initial choices, which we expanded upon as we developed our project. 
+We chose to implement the following interactive visualization techniques: slider to filter data ranges, dropdowns to select columns for x/y axes, button to switch x and y axes, tooltip to show data details, and dropdown to select variable for color encoding. These were our initial choices, which we expanded upon as we developed our project. 
 
 Our initial data domain was the Boston housing dataset, commonly used for data science algorithms. This dataset contains information collected by the U.S Census Service concerning housing in the area of Boston Mass. It was obtained from [this github page](https://github.com/selva86/datasets/blob/master/BostonHousing.csv), and has been used extensively throughout the literature to benchmark algorithms. This dataset has many variables:
 

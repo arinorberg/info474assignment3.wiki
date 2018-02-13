@@ -1,3 +1,35 @@
-Start either by choosing a data domain or choosing the interactive visualization techniques you will implement. Think about why the domain and the techniques are a good match for one another. 
+We chose to implement the following interactive visualization techniques: slider to filter data ranges, dropdowns to select columns for x/y axes, button to switch x and y axes, and dropdown to select variable for color encoding. These were our initial choices, which we expanded upon as we developed our project. 
 
-Then write a description of data domain and the interactive visualization application you will build. The description should include a storyboard of the interface/displays you will create. Be sure to explain the features of your application. Most importantly you should explain why the interaction techniques you will implement will be effective in the context of your data domain. The goal of this exercise is to think through the various concerns that go into the software implementation. This is why it is important that you perform this task first, before actually building the software.
+Our initial data domain was the Boston housing dataset, commonly used for data science algorithms. This dataset contains information collected by the U.S Census Service concerning housing in the area of Boston Mass. It was obtained from `[this github page](https://github.com/selva86/datasets/blob/master/BostonHousing.csv)`, and has been used extensively throughout the literature to benchmark algorithms. This dataset has many variables:
+
+There are 14 attributes in each case of the dataset. They are:
+
+CRIM - per capita crime rate by town
+
+ZN - proportion of residential land zoned for lots over 25,000 sq.ft.
+
+INDUS - proportion of non-retail business acres per town.
+
+CHAS - Charles River dummy variable (1 if tract bounds river; 0 otherwise)
+
+NOX - nitric oxides concentration (parts per 10 million)
+
+RM - average number of rooms per dwelling
+
+AGE - proportion of owner-occupied units built prior to 1940
+
+DIS - weighted distances to five Boston employment centres
+
+RAD - index of accessibility to radial highways
+
+TAX - full-value property-tax rate per $10,000
+
+PTRATIO - pupil-teacher ratio by town
+
+B - 1000(Bk - 0.63)^2 where Bk is the proportion of blacks by town
+
+LSTAT - % lower status of the population
+
+MEDV - Median value of owner-occupied homes in $1000's
+
+Many of these variables have a correlation with each other, making this dataset a good one for exploratory analysis. Plotting variations of this data's variables against each other provides insight into these correlations/effects, and gives the analyzer ideas for further analysis. Therefore, we wanted to create a visualization tool that facilitated exploratory analysis for complex and multivariate datasets. 

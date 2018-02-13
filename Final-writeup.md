@@ -4,7 +4,7 @@
 
 ## A brief description of your final interactive visualization application.
 
-We created an interactive scatterplot, that takes in a chosen dataset and allows a customize display of data. The x-axis and y-axis variables can be chosen from a dropdown menu of all the variables in the dataset. There is also a third dropdown menu to select a variable for color encoding. We also included a 'Reverse Axis' button to make it easier to compare the correlation between x and y, and y and x. The range of values for both the x and y axes can be filtered using a slider, that has a min and max handle. These dynamic queries allow users to narrow down the data the want to focus on. Lastly, we included a tooltip for data on demand. When hovering over a data point the x, y and color variable name and value details can be seen. 
+We created an interactive scatterplot, that takes in a chosen dataset and allows a customized display of data. The x-axis and y-axis variables can be chosen from a dropdown menu of all the variables in the dataset. There is also a third dropdown menu to select a variable for color encoding. We also included a 'Reverse Axis' button to make it easier to compare the correlation between x and y, and y and x. The range of values for both the x and y axes can be filtered using a slider, that has a min and max handle. These dynamic queries allow users to narrow down the data the want to focus on. Lastly, we included a tooltip for data on demand. When hovering over a data point the x, y and color variable name and value details can be seen. 
 
 ## An explanation of changes between the storyboard and the final implementation.
 

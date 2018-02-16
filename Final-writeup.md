@@ -8,7 +8,7 @@ We created an interactive scatterplot, that takes in the Boston dataset and allo
 
 ## An explanation of changes between the storyboard and the final implementation.
 
-Initially, wanted a range slider in which min and max criteria could be chosen, but was only able to implement a slider with a single max handle......
+Initially wanted a range slider in which both min and max criteria could be chosen, but was only able to implement a slider with a single max handle......
 
 
 ### [Bundled source code](https://github.com/arinorberg/info474assignment3)
@@ -22,3 +22,5 @@ Initially, wanted a range slider in which min and max criteria could be chosen, 
 9 hours saturday-sunday, 9 more hours during the week
 
 #### What aspects took the most time?
+
+everything 0___o

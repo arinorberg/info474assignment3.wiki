@@ -4,23 +4,24 @@
 
 ## A brief description of your final interactive visualization application.
 
-We created an interactive scatterplot, that takes in the Boston dataset and allows a customized display of data. The x-axis and y-axis variables can be chosen from a dropdown menu, with the option to select any of the variables in the dataset. There is also a third dropdown menu to select a variable for color encoding. Each new selection will reconfigure the graph. We also included a 'Reverse Axis' button for a simple one-click reconfiguration between the x and y variables. The range of values for both the x and y axes can be filtered using a slider with max handle. Through this direct manipulation the user can dynamically query the data to only include those they want to focus on. Lastly, we included a tooltip for data-on-demand. When hovering over a data point the current x, y and color variable name and value are shown. 
+We created an interactive scatterplot, that takes in the Boston dataset and allows a customized display of data. The x-axis and y-axis variables can be chosen from a dropdown menu, with the option to select any of the variables in the dataset. There is also a third dropdown menu to select a variable for color encoding. Each new selection will reconfigure the graph. We also included a 'Flip Axis' button for a simple one-click reconfiguration between the x and y variables. The range of values for both the x and y axes can be filtered using a slider with max handle. Through this direct manipulation the user can dynamically query the data to only include those they want to focus on. Lastly, we included a tooltip for data-on-demand. When hovering over a data point the current x, y and color variable name and value are shown. 
 
 ## An explanation of changes between the storyboard and the final implementation.
 
-Initially wanted a range slider in which both min and max criteria could be chosen, but was only able to implement a slider with a single max handle......
+Initially we wanted a range slider in which both min and max criteria could be chosen, but ended up only being able to implement a slider with max handle.
 
 
 ### [Bundled source code](https://github.com/arinorberg/info474assignment3)
 
 ### Breakdown for how work was split:
-#### Ari:
-#### Jill:
+
+#### Ari: Was able to focus on styling and implementing the filter features.
+#### Jill: Was able to focus on the dropdown feature.
+However, almost all of the building of the visualization and each of interactions was done together through a collaborative coding space. 
 
 ## Commentary on the development process
 #### Roughly how much time did you spend developing your application? 
-9 hours saturday-sunday, 9 more hours during the week
+9 hours saturday-sunday, 12 more hours during the week
 
 #### What aspects took the most time?
-
-everything 0___o
+There was a learning curve in figuring out how to use D3. So just being able to create a slider or a dropdown or a button created some roadblocks. Also, getting their functionalities to work was sometimes challenging. Such as having the button reconfigure the graph. The nature of our interactions caused us to keep track of a lot of variables, so whenever there was an interaction, sometimes updating the variables became complicated. This caused a few strange bugs that were hard to identify, and so debugging was also time-consuming. 

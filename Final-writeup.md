@@ -8,20 +8,20 @@ We created an interactive scatterplot, that takes in the Boston dataset and allo
 
 ## An explanation of changes between the storyboard and the final implementation.
 
-Initially we wanted a range slider in which both min and max criteria could be chosen, but ended up only being able to implement a slider with max handle.
-
+For the most part, we were able to implement all of the various filter features that we had storyboarded prior to building. 
+We did want to have a range slider in which both min and max criteria could be chosen, but ended up only being able to implement a slider with max handle.
 
 ### [Bundled source code](https://github.com/arinorberg/info474assignment3)
 
 ### Breakdown for how work was split:
 
-#### Ari: Was able to focus on styling and implementing the filter features.
-#### Jill: Was able to focus on the dropdown feature.
-However, almost all of the building of the visualization and each of interactions was done together through a collaborative coding space. 
+#### Ari: Was able to focus on the styling aspects and implementing the filter features.
+#### Jill: Was able to focus on the dropdown and button feature.
+However, almost all of the building of the visualization and each of interactions was done together through a collaborative coding space. Ultimately, we both helped each other and each contributed to every aspect of 
 
 ## Commentary on the development process
 #### Roughly how much time did you spend developing your application? 
 9 hours saturday-sunday, 12 more hours during the week
 
 #### What aspects took the most time?
-There was a learning curve in figuring out how to use D3. So just being able to create a slider or a dropdown or a button created some roadblocks. Also, getting their functionalities to work was sometimes challenging. Such as having the button reconfigure the graph. The nature of our interactions caused us to keep track of a lot of variables, so whenever there was an interaction, sometimes updating the variables became complicated. This caused a few strange bugs that were hard to identify, and so debugging was also time-consuming. 
+There was a learning curve in figuring out how to use D3, in which we had to do a lot of research and testing. Just being able to create a slider or a dropdown or a button created some roadblocks. Also, getting their functionalities to work was sometimes challenging. Such as having the button reconfigure the graph. The nature of our interactions caused us to keep track of a lot of variables, so whenever there was an interaction, updating the variables often became complicated. This caused a few strange bugs that were hard to identify, and so debugging was also time-consuming. 

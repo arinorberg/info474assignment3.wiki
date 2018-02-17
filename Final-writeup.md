@@ -8,8 +8,7 @@ We created an interactive scatterplot, that takes in the Boston dataset and allo
 
 ## An explanation of changes between the storyboard and the final implementation.
 
-For the most part, we were able to implement all of the various filter features that we had storyboarded prior to building. 
-We did want to have a range slider in which both min and max criteria could be chosen, but ended up only being able to implement a slider with max handle.
+For the most part, we were able to implement all of the various filter features that we had storyboarded prior to building. In addition, we added features to make our plotting application work more smoothly - including making sure the "switch axes" button switched the selected values for the x and y-axis dropdowns. We had hoped to potentially create a button to upload any multivariate csv (since our function for csv reading does read all of the headers of a csv), but did not manage to complete this step. In the future it would be exciting to expand this project to create a lower-scale application that compares to Tableau. Overall, we learned a lot about D3 from this assignment and improved our confidence in taking on D3 projects significantly. 
 
 ### [Bundled source code](https://github.com/arinorberg/info474assignment3)
 

@@ -1,6 +1,6 @@
 ## Data Description + Visualization Storyboards
 
-[insert from other wiki page]
+[link to data description and visualization storyboards](https://github.com/arinorberg/info474assignment3/wiki/Data-domain-and-interface-storyboard)
 
 ## A brief description of your final interactive visualization application.
 
@@ -17,11 +17,11 @@ We did want to have a range slider in which both min and max criteria could be c
 
 #### Ari: Was able to focus on the styling aspects and implementing the filter features.
 #### Jill: Was able to focus on the dropdown and button feature.
-However, almost all of the building of the visualization and each of interactions was done together through a collaborative coding space. Ultimately, we both helped each other and each contributed to every aspect of 
+However, almost all of the building of the visualization and each of interactions was done together through a collaborative coding space. We peer-programmed together to cross-check and optimize our project's features. Ultimately, we both helped each other and each contributed to every aspect of the project collaboratively.
 
 ## Commentary on the development process
 #### Roughly how much time did you spend developing your application? 
-9 hours saturday-sunday, 12 more hours during the week
+~21 hours
 
 #### What aspects took the most time?
 There was a learning curve in figuring out how to use D3, in which we had to do a lot of research and testing. Just being able to create a slider or a dropdown or a button created some roadblocks. Also, getting their functionalities to work was sometimes challenging. Such as having the button reconfigure the graph. The nature of our interactions caused us to keep track of a lot of variables, so whenever there was an interaction, updating the variables often became complicated. This caused a few strange bugs that were hard to identify, and so debugging was also time-consuming. 
